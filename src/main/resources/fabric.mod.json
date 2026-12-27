@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "hyperopt",
+  "version": "${version}",
+  "name": "HyperOpt",
+  "description": "Preset-based culling, mob AI throttling and particle reduction.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.hyperopt.HyperOpt"],
+    "client": ["dev.hyperopt.client.HyperOptClient"],
+    "modmenu": ["dev.hyperopt.client.ModMenuIntegration"]
+  },
+  "mixins": ["hyperopt.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" },
+  "suggests": { "modmenu": "*", "cloth-config": "*" }
+}

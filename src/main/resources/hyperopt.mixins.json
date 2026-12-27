@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.hyperopt.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["MobEntityMixin", "LivingEntityMixin"],
+  "client": [
+    "client.WorldRendererMixin", "client.EntityRenderManagerMixin", "client.EntityRendererMixin",
+    "client.BlockEntityRenderManagerMixin", "client.ParticleManagerMixin", "client.ClientWorldMixin",
+    "client.WeatherRenderingMixin", "client.CloudRendererMixin", "client.SkyRenderingMixin",
+    "client.SpriteAtlasTextureMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
