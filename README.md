@@ -1,4 +1,4 @@
-# HyperOpt (Fabric, Minecraft 1.21.11, Java 21)
+# HyperOpt (Fabric, Minecraft 1.21.11, Java 25)
 
 Build: `./gradlew build` -> `build/libs/hyperopt-1.0.0.jar` (not the -sources jar). Needs Fabric Loader + Fabric API.
 
